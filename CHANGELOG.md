@@ -5,3 +5,4 @@
 - 2023-09-30: add CI workflow
 - 2023-10-02: add whitelist merkle verification
 - 2023-10-02: improve error handling in deploy script
+- 2023-10-03: add initial project scaffold
