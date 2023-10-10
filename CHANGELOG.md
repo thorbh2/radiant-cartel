@@ -7,3 +7,4 @@
 - 2023-10-02: improve error handling in deploy script
 - 2023-10-03: add initial project scaffold
 - 2023-10-07: reduce contract size
+- 2023-10-10: add batch mint support
