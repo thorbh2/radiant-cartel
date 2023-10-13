@@ -11,3 +11,4 @@
 - 2023-10-12: style landing page
 - 2023-10-12: add whitelist merkle verification
 - 2023-10-13: add opensea metadata fields
+- 2023-10-13: update contract compiler
